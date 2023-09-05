@@ -1,1 +1,1 @@
-Bienvenidos a la wiki de conociendoCordoba!
+Bienvenidos a la wiki de Edu-Match!
