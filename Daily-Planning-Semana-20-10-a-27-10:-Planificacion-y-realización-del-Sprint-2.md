@@ -11,3 +11,7 @@ Se realizó una reunión a través de [Google Meet](https://meet.google.com/) pa
 **3. Review del sprint anterior**
 > Revisamos las tareas que quedaron para mejorar y que pasarán al sprint 2.
 
+**4. Planificacion de DEMO y detalles finales**
+> Acordamos dia y horario para realizar el video de la demo del producto final
+
+
